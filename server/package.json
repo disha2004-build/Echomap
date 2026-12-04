@@ -1,0 +1,29 @@
+{
+  "name": "echomap-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "*",
+    "cloudinary": "^2.11.0",
+    "cookie-parser": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "express": "*",
+    "express-rate-limit": "*",
+    "helmet": "*",
+    "jsonwebtoken": "*",
+    "mongoose": "*",
+    "morgan": "*",
+    "multer": "^2.5.0",
+    "socket.io": "*",
+    "zod": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  }
+}
